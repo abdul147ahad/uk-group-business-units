@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# pipeline working files (downloads, page text, model answer cache, intermediate outputs): rebuilt by `make run`
+data/
+eval/key_check.html
+# scoring reports from `make score-*`: rebuilt on demand
+eval/*_score.json

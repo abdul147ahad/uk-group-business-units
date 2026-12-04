@@ -1,0 +1,47 @@
+[project]
+name = "ukunits"
+version = "0.1.0"
+description = "Split UK groups into business units from Companies House accounts"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx>=0.28",
+    "pypdfium2>=4.30",   # Apache-2.0/BSD; chosen over PyMuPDF (AGPL) for commercial-use licensing
+    "pillow>=11",        # page images handed to the OCR engine
+    "pydantic>=2.9",     # validated data models at every boundary (extractors, evidence, storage)
+    "psycopg[binary]>=3.2",  # Postgres driver for step F (LGPL-3.0, used unmodified as a library)
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "ruff>=0.8"]
+# Optional: layout-aware document parsing (Docling, `make layout`). Large (PyTorch + models), so not in the base install.
+layout = ["docling>=2.0", "torch", "torchvision"]  # torch listed directly so the CPU-only source below applies
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "."]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 120
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/ukunits/evaluation/report.py" = ["E501"]  # HTML/CSS template lines read better unwrapped
+
+[tool.uv]
+package = false
+# The desktop OpenCV build needs graphics libraries (libGL) a server image lacks; the headless build is used.
+override-dependencies = ["opencv-python; sys_platform == 'never'"]
+
+# PyTorch from its CPU-only index: the default PyPI build for Linux bundles several GB of NVIDIA CUDA
+# libraries that are useless here (no NVIDIA GPU in Docker on a Mac, nor on a CPU batch server).
+[tool.uv.sources]
+torch = [{ index = "pytorch-cpu" }]
+torchvision = [{ index = "pytorch-cpu" }]
+
+[[tool.uv.index]]
+name = "pytorch-cpu"
+url = "https://download.pytorch.org/whl/cpu"
+explicit = true

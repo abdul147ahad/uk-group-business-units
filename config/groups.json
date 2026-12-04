@@ -1,0 +1,30 @@
+{
+  "source": "Case Study: Splitting UK Groups into Business Units. Numbers as given in the brief.",
+  "groups": [
+    {"id": 1,  "name": "Shell plc",                                   "type": "listed",        "company_number": "04366849", "note": "Shell has many other UK entities; use this one"},
+    {"id": 2,  "name": "BP p.l.c.",                                   "type": "listed",        "company_number": "00102498", "note": ""},
+    {"id": 3,  "name": "Unilever PLC",                                "type": "listed",        "company_number": "00041424", "note": ""},
+    {"id": 4,  "name": "RELX PLC",                                    "type": "listed",        "company_number": "00077536", "note": "RELX Group plc is a separate entity; use this one"},
+    {"id": 5,  "name": "Associated British Foods plc",                "type": "listed",        "company_number": "00293262", "note": ""},
+    {"id": 6,  "name": "Rolls-Royce Holdings plc",                    "type": "listed",        "company_number": "07524813", "note": ""},
+    {"id": 7,  "name": "BAE Systems plc",                             "type": "listed",        "company_number": "01470151", "note": ""},
+    {"id": 8,  "name": "Halma plc",                                   "type": "listed",        "company_number": "00040932", "note": "Registered as Halma Public Limited Company"},
+    {"id": 9,  "name": "Smiths Group plc",                            "type": "listed",        "company_number": "00137013", "note": ""},
+    {"id": 10, "name": "Diageo plc",                                  "type": "listed",        "company_number": "00023307", "note": ""},
+    {"id": 11, "name": "Compass Group PLC",                           "type": "listed",        "company_number": "04083914", "note": ""},
+    {"id": 12, "name": "Tesco PLC",                                   "type": "listed",        "company_number": "00445790", "note": ""},
+    {"id": 13, "name": "John Lewis Partnership plc",                  "type": "unlisted_plc",  "company_number": "00238937", "note": ""},
+    {"id": 14, "name": "John Swire & Sons Limited",                   "type": "private",       "company_number": "00133143", "note": ""},
+    {"id": 15, "name": "J.C. Bamford Excavators Limited (JCB)",       "type": "private",       "company_number": "00561597", "note": ""},
+    {"id": 16, "name": "Greene King Limited",                         "type": "private",       "company_number": "00024511", "note": ""},
+    {"id": 17, "name": "Stagecoach Group Limited",                    "type": "private",       "company_number": "SC100764", "note": "Scottish number"},
+    {"id": 18, "name": "Mott MacDonald Group Limited",                "type": "private",       "company_number": "01110949", "note": ""},
+    {"id": 19, "name": "Arup Group Limited",                          "type": "private",       "company_number": "01312454", "note": ""},
+    {"id": 20, "name": "Wates Group Limited",                         "type": "private",       "company_number": "01824828", "note": ""},
+    {"id": 21, "name": "Willmott Dixon Holdings Limited",             "type": "private",       "company_number": "00198032", "note": ""},
+    {"id": 22, "name": "Arnold Clark Automobiles Limited",            "type": "private",       "company_number": "SC036386", "note": "Scottish number"},
+    {"id": 23, "name": "Mace Limited",                                "type": "private",       "company_number": "02410626", "note": ""},
+    {"id": 24, "name": "British United Provident Association Limited (Bupa)", "type": "private", "company_number": "00432511", "note": "Limited by guarantee, no shares"},
+    {"id": 25, "name": "Boparan Holdings Limited",                    "type": "private",       "company_number": "03558065", "note": ""}
+  ]
+}
